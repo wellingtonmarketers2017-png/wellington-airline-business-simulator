@@ -1,2 +1,3 @@
-# Wellington Airline Business Simulator V5
-Static portable HTML, open index.html or deploy extracted content to Vercel. KPI step 13 changes scheduled fleet across all management, RM, operating and finance tabs. Same load vs equal bookings comparison; existing separate charter preserved. V4 browser data migrated when accessible. Presets are indicative; update actual operator costs, fuel, approvals, and contract. No live deployment performed.
+# Wellington Airlines Business Simulator V6
+Deploy this static bundle to Vercel or another static host. No build command, dependencies, environment variables or API credentials are required. Extract to project root and serve index.html. Retain the source ZIP and commit changes to your chosen repository before deploying.
+KPI step 14: domestic organic/partnership channels, capacity limits, active calendar and 5% sensitivity. No uplift is assumed by default. Local browser storage migrates V5/V4 when served from the same origin; use CSV export for recorded scenarios. Separate tickets are not protected interline bookings.
