@@ -1,3 +1,4 @@
-# Wellington Airlines Business Simulator V6
-Deploy this static bundle to Vercel or another static host. No build command, dependencies, environment variables or API credentials are required. Extract to project root and serve index.html. Retain the source ZIP and commit changes to your chosen repository before deploying.
-KPI step 14: domestic organic/partnership channels, capacity limits, active calendar and 5% sensitivity. No uplift is assumed by default. Local browser storage migrates V5/V4 when served from the same origin; use CSV export for recorded scenarios. Separate tickets are not protected interline bookings.
+# Wellington Airlines Business Simulator V7
+Static deployment bundle. Extract to the repository root and serve index.html; no build command, dependencies or API credentials. V7 migrates the local V6/V5/V4 scenario data on the same origin.
+KPI 15: S5 lessor continuity and liquidity. Lease-cash target within fixed-cost runway; only incremental top-up affects protected cash and financing. Selected-month aircraft unavailability enters shared operations calendar; non-overlapping fleet-equivalent days. Manual arrears, signed backup and cure checks are governance flags, not new expenses. This is planning decision support, not operational clearance or live bank/aircraft data.
+KPI 16: compare term financing and staged OD; standby days/rate/activation sensitivity and Year 3 equity raise, ownership dilution, debt payoff and cash protection. The conditional post-close sensitivity is separate from live pre-close financial statements.
