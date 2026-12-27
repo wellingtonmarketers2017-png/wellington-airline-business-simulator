@@ -1,4 +1,5 @@
-# Wellington Airlines Business Simulator V7
-Static deployment bundle. Extract to the repository root and serve index.html; no build command, dependencies or API credentials. V7 migrates the local V6/V5/V4 scenario data on the same origin.
-KPI 15: S5 lessor continuity and liquidity. Lease-cash target within fixed-cost runway; only incremental top-up affects protected cash and financing. Selected-month aircraft unavailability enters shared operations calendar; non-overlapping fleet-equivalent days. Manual arrears, signed backup and cure checks are governance flags, not new expenses. This is planning decision support, not operational clearance or live bank/aircraft data.
-KPI 16: compare term financing and staged OD; standby days/rate/activation sensitivity and Year 3 equity raise, ownership dilution, debt payoff and cash protection. The conditional post-close sensitivity is separate from live pre-close financial statements.
+# Wellington Airlines Business Simulator V8
+Static Vercel bundle: extract to repository root, serve index.html; no dependencies or build step.
+V8 preserves all V7 tabs, data migration on the same origin, and 16 KPI stages.
+Launch tab: choose scheduled operating model, first commercial operating month and pre-service rent months. Changes propagate through monthly/annual P&L, cash flow, financing, valuation and OD alternatives. Manual evidence checklist is not regulatory authorisation. Separate charter schedule is unchanged. The early rent is an incremental operator fixed cost; actual deposit and payment timing must be agreed. V8 recognises no scheduled passenger revenue before launch. Default matches V7 (Month 7, no early rent).
+CSV and input backup/restore remain available. Local browser storage uses V8, migrating V7 first.
